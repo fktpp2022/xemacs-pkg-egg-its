@@ -1,0 +1,19 @@
+(egg-its
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution mule
+   priority high
+   category CATEGORY
+   dump nil
+   description "MULE: Wnn (4.2 and 6) support.  SJ3 support."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (egg-cnpinyin egg-cnzhuyin egg-cwnn-leim egg-jisx0201 egg-jsymbol egg-kwnn-leim egg-leim egg-sj3-client egg-sj3-leim egg-sj3 egg-wnn egg)
+   requires (REQUIRES)
+   type regular
+))
